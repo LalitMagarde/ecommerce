@@ -14,8 +14,9 @@ const useInfinite = () => {
             );
             if (data.length === 0) {
                 sethasMore(false);
-            } else {
+            }else {
                 dispatch(lazyloadproduct(data));
+                console.log(products);
             }
         } catch (error) {
             console.log(error);

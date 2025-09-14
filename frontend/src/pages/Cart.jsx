@@ -4,6 +4,7 @@ import { asyncupdateuser } from "../store/actions/userActions";
 const Cart = () => {
     const dispatch = useDispatch();
     const { user } = useSelector((state) => state.userReducer);
+    
 
     const IncreaseQuantity = (index) => {
         const copyUser = { ...user, cart: [...user.cart] };
